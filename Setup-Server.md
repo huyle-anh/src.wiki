@@ -22,3 +22,8 @@ Resource not found: rosbridge_server
 NODES                                                                                                                                                         The traceback for the exception was written to the log file
 ```
 -> Fixed: `sudo apt-get install ros-melodic-rosbridge-server`
+```
+root@ampsw:/home0/ampsw/Downloads/cds# rosrun lane_detect lane_detect _image_transport:=compressed
+GStreamer: Error opening bin: unexpected reference "video" - ignoring
+```
+-> Fixed: Enable `WITH_GSTREAMER_0_10` on OPENCV use Cmake to check
