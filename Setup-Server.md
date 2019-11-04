@@ -16,10 +16,10 @@ libgtk-3-dev libatlas-base-dev gfortran
 Issue:
 ```
 Resource not found: rosbridge_server
- * /rosdistro: melodic                                                                                                                                        ROS path [0]=/opt/ros/melodic/share/ros
- * /rosversion: 1.14.3                                                                                                                                        ROS path [1]=/home0/ampsw/Downloads/cds/src
-                                                                                                                                                              ROS path [2]=/opt/ros/melodic/share
-NODES                                                                                                                                                         The traceback for the exception was written to the log file
+ROS path [0]=/opt/ros/melodic/share/ros
+ROS path [1]=/home0/ampsw/Downloads/cds/src
+ROS path [2]=/opt/ros/melodic/share
+The traceback for the exception was written to the log file
 ```
 -> Fixed: `sudo apt-get install ros-melodic-rosbridge-server`
 ```
