@@ -8,7 +8,10 @@ catkin_make
 source devel/setup.sh
 roslaunch video_stream video_stream.launch
 ```
-2. Open Simualator 
+2. Open Simualator
+```
+team1 - ws://127.0.0.1:9090
+```
 
 3. Run code example
 ```
