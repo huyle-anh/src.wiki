@@ -1,10 +1,5 @@
 1. Install ROS Melodic on Ubuntu 18.04 Base
 Refer: [http://wiki.ros.org/melodic/Installation/Ubuntu](http://wiki.ros.org/melodic/Installation/Ubuntu)
-* At step 1.4 just run command
-```
-sudo apt install ros-melodic-desktop-full
-sudo apt install ros-melodic-ros-base
-```
 2. Use Cmake to install OpenCV 3.4.3
 * Download package at: [https://github.com/opencv/opencv/releases/tag/3.4.3](https://github.com/opencv/opencv/releases/tag/3.4.3)
 3. The libs should be install
