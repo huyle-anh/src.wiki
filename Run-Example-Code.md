@@ -5,7 +5,7 @@ mkdir -p ~/catkin_ws/
 cd ~/catkin_ws/
 git clone https://github.com/cipherdev/src.git
 catkin_make
-source devel/setup.sh
+source devel/setup.bash
 roslaunch video_stream video_stream.launch
 ```
 2. Open Simualator
